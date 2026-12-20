@@ -38,12 +38,15 @@ h2{margin:0 0 2.5rem;font-size:clamp(1.4rem,4.5vw,1.9rem);font-weight:700;letter
 .projects{list-style:none;margin:0;padding:0}
 .projects li{border-bottom:1px solid var(--line)}
 .projects li:first-child{border-top:1px solid var(--line)}
-.projects a{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.3rem 0;text-decoration:none;font-size:clamp(1.3rem,5vw,2rem);font-weight:700;letter-spacing:-.5px;color:var(--muted);transition:color .25s,padding-left .25s}
-.projects a:hover,.projects a:focus-visible{color:var(--ink);padding-left:.75rem;outline:none}
-.projects a span{font-weight:400;font-size:1.2rem;opacity:0;transition:opacity .25s}
-.projects a:hover span,.projects a:focus-visible span{opacity:1}
+.projects a{display:block;padding:1.3rem 0;text-decoration:none;transition:padding-left .25s}
+.projects a:hover,.projects a:focus-visible{padding-left:.75rem;outline:none}
+.projects .row{display:flex;justify-content:space-between;align-items:center;gap:1rem;font-size:clamp(1.3rem,5vw,2rem);font-weight:700;letter-spacing:-.5px;color:var(--muted);transition:color .25s}
+.projects a:hover .row,.projects a:focus-visible .row{color:var(--ink)}
+.projects .row span{font-weight:400;font-size:1.2rem;opacity:0;transition:opacity .25s}
+.projects a:hover .row span,.projects a:focus-visible .row span{opacity:1}
+.projects .desc{display:block;margin:.25rem 0 0;color:var(--muted);font-size:.95rem;font-weight:300;line-height:1.5}
 footer{padding:2.5rem 0 3rem;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}
-@media (hover:none){.projects a span{opacity:1}}
+@media (hover:none){.projects .row span{opacity:1}}
 </style>
 </head>
 <body>
@@ -74,12 +77,12 @@ footer{padding:2.5rem 0 3rem;border-top:1px solid var(--line);color:var(--muted)
   <section id="proiecte">
     <h2>Proiecte</h2>
     <ul class="projects">
-      <li><a href="https://non-stop.ro" target="_blank" rel="noopener">non-stop.ro <span aria-hidden="true">↗</span></a></li>
-      <li><a href="https://moment.ro" target="_blank" rel="noopener">moment.ro <span aria-hidden="true">↗</span></a></li>
-      <li><a href="https://volte.ro" target="_blank" rel="noopener">volte.ro <span aria-hidden="true">↗</span></a></li>
-      <li><a href="https://e-home.ro" target="_blank" rel="noopener">e-home.ro <span aria-hidden="true">↗</span></a></li>
-      <li><a href="https://serv.ro" target="_blank" rel="noopener">serv.ro <span aria-hidden="true">↗</span></a></li>
-      <li><a href="https://elda.com.ro/" target="_blank" rel="noopener">elda.com.ro <span aria-hidden="true">↗</span></a></li>
+      <li><a href="https://non-stop.ro" target="_blank" rel="noopener"><span class="row">non-stop.ro <span aria-hidden="true">↗</span></span><span class="desc">Anunțuri publicate rapid, cu verificare prin WhatsApp.</span></a></li>
+      <li><a href="https://moment.ro" target="_blank" rel="noopener"><span class="row">moment.ro <span aria-hidden="true">↗</span></span><span class="desc">Știrile zilei, curs valutar BNR, calendar ortodox și horoscop, în fiecare zi.</span></a></li>
+      <li><a href="https://volte.ro" target="_blank" rel="noopener"><span class="row">volte.ro <span aria-hidden="true">↗</span></span><span class="desc">Ghid de telefonie mobilă: VoLTE, eSIM, roaming și setări de rețea.</span></a></li>
+      <li><a href="https://e-home.ro" target="_blank" rel="noopener"><span class="row">e-home.ro <span aria-hidden="true">↗</span></span><span class="desc">Ghid de energie pentru casă: prosumatori, panouri fotovoltaice și Casa Verde.</span></a></li>
+      <li><a href="https://serv.ro" target="_blank" rel="noopener"><span class="row">serv.ro <span aria-hidden="true">↗</span></span><span class="desc">Testează-ți viteza la internet.</span></a></li>
+      <li><a href="https://elda.com.ro/" target="_blank" rel="noopener"><span class="row">elda.com.ro <span aria-hidden="true">↗</span></span><span class="desc">Centre de imagistică medicală RMN și CT în București.</span></a></li>
     </ul>
   </section>
 </main>
